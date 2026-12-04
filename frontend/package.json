@@ -17,7 +17,7 @@
     "react-signature-canvas": "^1.0.6",
     "@azure/msal-browser": "^3.0.0",
     "@azure/msal-react": "^2.0.0",
-    "pdfjs-dist": "^3.10.111"
+    "pdfjs-dist": "^6.5.438"
   },
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.7",
